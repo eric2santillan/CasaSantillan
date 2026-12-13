@@ -6,17 +6,17 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="referrer" content="no-referrer">
 <title>Casa Board</title>
-<link rel="preload" href="fonts/fraunces-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/atkinson-hyperlegible-next-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/nunito-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/open-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏡</text></svg>">
 <style>
   /* This file contains no household data. Everything shown is decrypted in the browser from data.enc.json. */
-  /* Fonts: SIL OFL, self-hosted (Fontsource latin subsets). Fraunces for display, Atkinson Hyperlegible Next for reading. */
-  @font-face { font-family: "Fraunces"; src: url("fonts/fraunces-latin-wght-normal.woff2") format("woff2"); font-weight: 100 900; font-style: normal; font-display: swap; }
-  @font-face { font-family: "Atkinson Hyperlegible Next"; src: url("fonts/atkinson-hyperlegible-next-latin-wght-normal.woff2") format("woff2"); font-weight: 200 800; font-style: normal; font-display: swap; }
+  /* Fonts: SIL OFL, self-hosted (Fontsource latin subsets). Nunito for display, Open Sans for reading. */
+  @font-face { font-family: "Nunito"; src: url("fonts/nunito-latin-wght-normal.woff2") format("woff2"); font-weight: 200 1000; font-style: normal; font-display: swap; }
+  @font-face { font-family: "Open Sans"; src: url("fonts/open-sans-latin-wght-normal.woff2") format("woff2"); font-weight: 300 800; font-style: normal; font-display: swap; }
   :root {
-    --font-display: "Fraunces", Georgia, "Times New Roman", serif;
-    --font-body: "Atkinson Hyperlegible Next", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    --font-display: "Nunito", "Open Sans", -apple-system, sans-serif;
+    --font-body: "Open Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
     --bg: #f6f3ee; --card: #ffffff; --ink: #1f1d1a; --muted: #655f57; --line: #e8e2d8;
     --accent: #6f4596; --accent-soft: #f1eaf7;
     --off-bg: #fbecd6; --off-ink: #7a4a0c; --school-bg: #e3f1e8; --school-ink: #1f5c39; --free-bg: #efebe5; --free-ink: #5d574f;
@@ -48,7 +48,7 @@
   }
   .wrap { max-width: 1280px; margin: 0 auto; padding: 1.25rem 16px 3rem; }
   header { display: flex; align-items: flex-end; justify-content: space-between; gap: 0.75rem 1rem; flex-wrap: wrap; margin-bottom: 1.1rem; }
-  .date { font-family: var(--font-display); font-weight: 600; font-size: clamp(2.1rem, 1.4rem + 2.6vw, 3.4rem); line-height: 1.02; letter-spacing: -0.025em; text-wrap: balance; }
+  .date { font-family: var(--font-display); font-weight: 800; font-size: clamp(2.1rem, 1.4rem + 2.6vw, 3.4rem); line-height: 1.02; letter-spacing: -0.025em; text-wrap: balance; }
   .sub { color: var(--muted); font-size: 0.9rem; margin-top: 0.35rem; letter-spacing: 0.01em; }
   .pill { font-size: 0.8rem; color: var(--muted); background: var(--card); border: 1px solid var(--line); padding: 0.35rem 0.8rem; border-radius: 999px; white-space: nowrap; font-variant-numeric: tabular-nums; }
   .stale { background: var(--warn-soft); color: var(--warn); border: 1px solid var(--warn); border-radius: var(--radius); padding: 0.8rem 1rem; margin-bottom: 1rem; font-weight: 700; }
@@ -64,7 +64,7 @@
   /* Day cards */
   .person { display: grid; grid-template-columns: 8.2rem 1fr; gap: 0.9rem; padding: 0.85rem 0; border-top: 1px solid var(--line); align-items: start; }
   .person:first-of-type { border-top: 0; padding-top: 0.15rem; }
-  .who { display: flex; align-items: center; gap: 0.45rem; font-family: var(--font-display); font-weight: 600; font-size: 1.35rem; line-height: 1.2; letter-spacing: -0.01em; }
+  .who { display: flex; align-items: center; gap: 0.45rem; font-family: var(--font-display); font-weight: 800; font-size: 1.35rem; line-height: 1.2; letter-spacing: -0.01em; }
   .who .em { width: 1.35em; flex: none; text-align: center; font-size: 0.95em; }
   .items { display: flex; flex-direction: column; gap: 0.45rem; padding-top: 0.15rem; }
   .item { display: grid; grid-template-columns: 5.4rem 1fr; gap: 0.6rem; align-items: baseline; }
@@ -93,7 +93,7 @@
   .prep { border-top: 1px solid var(--line); padding: 0.9rem 0 0.4rem; }
   .prep:first-of-type { border-top: 0; padding-top: 0; }
   .prep-when { color: var(--accent); font-weight: 700; font-size: 0.82rem; letter-spacing: 0.03em; font-variant-numeric: tabular-nums; }
-  .prep-title { font-family: var(--font-display); font-weight: 600; font-size: 1.25rem; line-height: 1.2; letter-spacing: -0.01em; margin: 0.15rem 0 0.25rem; text-wrap: balance; }
+  .prep-title { font-family: var(--font-display); font-weight: 800; font-size: 1.25rem; line-height: 1.2; letter-spacing: -0.01em; margin: 0.15rem 0 0.25rem; text-wrap: balance; }
   label.check { display: flex; gap: 0.7rem; align-items: flex-start; padding: 0.45rem 0; cursor: pointer; font-size: 1.05rem; line-height: 1.35; }
   label.check input { width: 1.5rem; height: 1.5rem; margin: 0; accent-color: var(--ok); flex: none; }
   label.check.done span { text-decoration: line-through; color: var(--muted); }
@@ -103,13 +103,13 @@
   .up:first-of-type { border-top: 0; padding-top: 0; }
   .up .d { display: flex; flex-direction: column; line-height: 1.1; }
   .up .wd { font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted); }
-  .up .dn { font-family: var(--font-display); font-weight: 600; font-size: 1.3rem; font-variant-numeric: tabular-nums; letter-spacing: -0.01em; }
+  .up .dn { font-family: var(--font-display); font-weight: 800; font-size: 1.3rem; font-variant-numeric: tabular-nums; letter-spacing: -0.01em; }
   .up .what { font-size: 1rem; }
 
   /* Lock screen */
   .lock { min-height: 100dvh; display: grid; place-items: center; padding: 16px; }
   .lock form { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.75rem; width: min(400px, 100%); display: grid; gap: 0.9rem; }
-  .lock h1 { margin: 0; font-family: var(--font-display); font-weight: 600; font-size: 2rem; letter-spacing: -0.02em; }
+  .lock h1 { margin: 0; font-family: var(--font-display); font-weight: 800; font-size: 2rem; letter-spacing: -0.02em; }
   .lock input[type=password] { font: inherit; font-size: 1.05rem; padding: 0.75rem 0.9rem; border-radius: 12px; border: 1px solid var(--line); background: var(--bg); color: var(--ink); width: 100%; }
   .lock button { font: inherit; font-weight: 700; font-size: 1.05rem; padding: 0.75rem; border-radius: 12px; border: 0; background: var(--accent); color: #fff; cursor: pointer; }
   :root[data-theme="dark"] .lock button { color: #171614; }
